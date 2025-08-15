@@ -3,7 +3,6 @@ Machine learning models for prediction applications in unrelated data.
 
 # In this package:
 This package contains Jupyter notebook code for pre-processing perturbational single cell RNA sequencing, or Perturb-Seq, data in order to train a multi layer perceptron classifier for the purpose of classifying cells into functionally annotated clusters based on gene expression.
-There are two sets of notebooks and two sets of data: That from the original 2016 Perturb-Seq paper (PS_2016) and that from the 2022 Genome-Wide Perturb-Seq study (GWPS). They are not dependent upon each other, and you may choose to work with either or both. For each package, please use the notebooks in the order they are listed below.
 
 **Python version:** Python 3.11.5
 # Conda Environment:
